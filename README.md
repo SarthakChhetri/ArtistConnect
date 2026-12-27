@@ -8,7 +8,7 @@ Live music can make cafes, restaurants, and other businesses more engaging, but 
 
 At the same time, talented independent musicians often lack a platform to showcase their work and find genuine performance opportunities. Many rely on personal contacts, social media, or word of mouth to get gigs.
 
-## Our Solution
+## Solution
 
 ArtistConnect aims to bridge this gap by providing a common platform where musicians can showcase their talent and businesses can discover and connect with suitable performers.
 
